@@ -1,0 +1,16 @@
+{
+  "worlds": [
+    {
+      "id": "world-01",
+      "title": "Dunia 1 — Alam Ilmu",
+      "status": "active",
+      "levels": [
+        {"id":"w1-l1","title":"Jejak Pertama","type":"tutorial","unlocked":true},
+        {"id":"w1-l2","title":"Laluan Ilmu","type":"multiple-choice","unlocked":false},
+        {"id":"w1-l3","title":"Sungai Teka-Teki","type":"matching","unlocked":false},
+        {"id":"w1-l4","title":"Perpustakaan Ilmu","type":"sequence","unlocked":false},
+        {"id":"w1-l5","title":"Arena Cabaran","type":"mixed","unlocked":false}
+      ]
+    }
+  ]
+}

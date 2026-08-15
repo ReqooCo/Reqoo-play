@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "bm-w1-l1-q01",
+      "subject": "Bahasa Melayu",
+      "topic": "Kosa kata",
+      "type": "multiple-choice",
+      "prompt": "Pilih perkataan yang paling hampir maksudnya dengan ‘gembira’.",
+      "options": ["Sedih", "Suka", "Marah", "Takut"],
+      "answer": "Suka",
+      "explanation": "‘Suka’ membawa maksud berasa senang atau gembira.",
+      "difficulty": 1,
+      "points": 100,
+      "hint": "Fikirkan perkataan yang menunjukkan perasaan senang.",
+      "tags": ["bahasa-melayu", "kosa-kata", "dunia-1", "level-1"]
+    },
+    {
+      "id": "math-w1-l1-q01",
+      "subject": "Matematik",
+      "topic": "Operasi asas",
+      "type": "multiple-choice",
+      "prompt": "Berapakah 7 + 5?",
+      "options": ["10", "11", "12", "13"],
+      "answer": "12",
+      "explanation": "7 ditambah 5 ialah 12.",
+      "difficulty": 1,
+      "points": 100,
+      "hint": "Tambah lima langkah selepas 7.",
+      "tags": ["matematik", "operasi-asas", "dunia-1", "level-1"]
+    },
+    {
+      "id": "sains-w1-l1-q01",
+      "subject": "Sains",
+      "topic": "Hidup dan bukan hidup",
+      "type": "multiple-choice",
+      "prompt": "Yang manakah benda hidup?",
+      "options": ["Batu", "Pokok", "Meja", "Pensel"],
+      "answer": "Pokok",
+      "explanation": "Pokok ialah benda hidup kerana ia menjalankan proses kehidupan.",
+      "difficulty": 1,
+      "points": 100,
+      "hint": "Cari sesuatu yang membesar dan memerlukan air.",
+      "tags": ["sains", "benda-hidup", "dunia-1", "level-1"]
+    },
+    {
+      "id": "pksk-w1-l1-q01",
+      "subject": "PKSK",
+      "topic": "Logik",
+      "type": "sequence",
+      "prompt": "Susun nombor berikut daripada yang paling kecil kepada yang paling besar.",
+      "options": ["8", "3", "6", "1"],
+      "answer": ["1", "3", "6", "8"],
+      "explanation": "Susunan menaik bermula dengan nombor paling kecil.",
+      "difficulty": 1,
+      "points": 120,
+      "hint": "Mulakan dengan nombor yang paling kecil.",
+      "tags": ["pksk", "logik", "susunan", "dunia-1", "level-1"]
+    }
+  ]
+}

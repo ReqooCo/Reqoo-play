@@ -1,5 +1,5 @@
 const W=1280,H=720;
-const cfg={type:Phaser.WEBGL,parent:'game',backgroundColor:'#65cdf4',scale:{mode:Phaser.Scale.RESIZE,autoCenter:Phaser.Scale.CENTER_BOTH,width:W,height:H},render:{antialias:true,powerPreference:'high-performance'},scene:{preload,create,update}};
+const cfg={type:Phaser.AUTO,parent:'game',backgroundColor:'#65cdf4',scale:{mode:Phaser.Scale.RESIZE,autoCenter:Phaser.Scale.CENTER_BOTH,width:W,height:H},render:{antialias:true,powerPreference:'high-performance'},scene:{preload,create,update}};
 let cat,shadow,butterfly,prompt,dir=1,locked=false,sudahMula=false,world;
 function preload(){this.load.svg('world-01','./assets/world-01.svg?v=1',{width:W,height:H});this.load.svg('reqoo-cat','./assets/reqoo-cat.svg?v=2',{width:360,height:430});}
 function create(){const s=this,w=s.scale.width,h=s.scale.height,u=Math.min(1,h/720,w/440); // u: skala tulisan ikut skrin

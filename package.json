@@ -1,0 +1,10 @@
+{
+  "name": "reqoo-play",
+  "private": true,
+  "scripts": {
+    "semak": "wrangler deploy --dry-run --outdir .wrangler/semak"
+  },
+  "devDependencies": {
+    "wrangler": "4.129.0"
+  }
+}

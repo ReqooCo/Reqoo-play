@@ -1,0 +1,28 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "reqoo-play",
+  "compatibility_date": "2026-08-29",
+  "workers_dev": false,
+  "preview_urls": false,
+  "keep_vars": true,
+  "main": "src/worker.js",
+  "assets": {
+    "directory": "public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "routes": [
+    {
+      "pattern": "reqoo.co/play",
+      "zone_name": "reqoo.co"
+    },
+    {
+      "pattern": "reqoo.co/play/*",
+      "zone_name": "reqoo.co"
+    },
+    {
+      "pattern": "play.reqoo.co/*",
+      "zone_name": "reqoo.co"
+    }
+  ]
+}
